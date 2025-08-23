@@ -3,7 +3,7 @@ a=4;
 b=4;
 c=a+b;
 console.log("additiion of two numbers is =",c);
-//conditional statement
+
 let num=25;
 if(num>0){
     console.log("number is positive");
@@ -14,18 +14,14 @@ else if(num<0){
 else{
     console.log("number is zero");
 }
-//ternary operator
+
  let age =25;
  let result=age>=18?"you are eligible for vote":"you are not eligible for vote";
  console.log(result);
- /*write a code which can give grades to students acccording to their scores:
- 90-100,A
- 70-89,B
- 60-69,C
- 50-59,D
- 0-49,F
- */
-let score=85;
+ 
+
+let score=prompt("Enter your number");
+console.log(score);
 let grade;
 if(score>=90&&score<=100){
     grade="A";
